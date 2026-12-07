@@ -38,6 +38,7 @@ anilibria.uno
 answers.ea.com
 anthropic.com
 anticheat.faceit.com
+antigravity.google
 apexlegends.com
 apexlegends.tracker.gg
 api-h2.tiktokv.com
@@ -133,6 +134,7 @@ bsc.getblock.io
 bstatic.com
 bungie.net
 business-api.tiktok.com
+businessaicode.googleapis.com
 bytecdn.cn
 byted-static.com
 byted.org
@@ -165,6 +167,7 @@ claude.com
 client-api.battle.net
 client.faceit.com
 clipdrop.co
+cloudcode-pa.googleapis.com
 cnn.com
 cod.tracker.gg
 code.visualstudio.com
@@ -188,6 +191,7 @@ csgo.com
 ctldl.windowsupdate.com
 currenttime.tv
 cyberpunk.net
+daily-cloudcode-pa.googleapis.com
 data.ea.com
 de.api.io.mi.com
 deepl.com
