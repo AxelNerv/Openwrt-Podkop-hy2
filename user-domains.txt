@@ -749,6 +749,11 @@ vrchat.com
 vsassets.io
 vscode-cdn.net
 vt.tiktok.com
+wallet.tg
+walletbot.me
+wallettg.com
+wallettg.net
+walt.io
 warcraft.com
 wargaming.net
 warhammer.com
